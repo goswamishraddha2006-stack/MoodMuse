@@ -2287,3 +2287,1876 @@ body > *:not(.ambient-background) {
         transition-duration: 0.01ms !important;
     }
 }
+/* CHILL MOOD CARD */
+.mood-chill {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.mood-chill::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background:
+        linear-gradient(
+            rgba(10, 8, 25, 0.35),
+            rgba(10, 8, 25, 0.55)
+        ),
+        url("assets/Chill time.jfif") center / cover no-repeat;
+
+    opacity: 0.8;
+    transition: transform 0.6s ease, opacity 0.6s ease;
+}
+
+.mood-chill:hover::before {
+    transform: scale(1.06);
+    opacity: 1;
+}
+/* ENERGETIC MOOD CARD */
+.mood-energetic {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.mood-energetic::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background:
+        linear-gradient(
+            rgba(10, 8, 25, 0.30),
+            rgba(10, 8, 25, 0.55)
+        ),
+        url("assets/energetic.jfif") center / cover no-repeat;
+
+    opacity: 0.82;
+    transition: transform 0.6s ease, opacity 0.6s ease;
+}
+
+.mood-energetic:hover::before {
+    transform: scale(1.06);
+    opacity: 1;
+}
+/* HAPPY MOOD CARD */
+.mood-happy {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.mood-happy::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background:
+        linear-gradient(
+            rgba(10, 8, 25, 0.25),
+            rgba(10, 8, 25, 0.50)
+        ),
+        url("assets/happy.jfif") center / cover no-repeat;
+
+    opacity: 0.82;
+    transition: transform 0.6s ease, opacity 0.6s ease;
+}
+
+.mood-happy:hover::before {
+    transform: scale(1.06);
+    opacity: 1;
+}
+/* NIGHT DRIVE MOOD CARD */
+.mood-night {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.mood-night::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background:
+        linear-gradient(
+            rgba(9, 8, 28, 0.30),
+            rgba(9, 8, 28, 0.60)
+        ),
+        url("assets/night drive.jfif") center / cover no-repeat;
+
+    opacity: 0.82;
+    transition: transform 0.6s ease, opacity 0.6s ease;
+}
+
+.mood-night:hover::before {
+    transform: scale(1.06);
+    opacity: 1;
+}
+/* ROMANTIC MOOD CARD */
+.mood-romantic {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.mood-romantic::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background:
+        linear-gradient(
+            rgba(25, 10, 30, 0.30),
+            rgba(25, 10, 30, 0.55)
+        ),
+        url("assets/romantic.jfif") center / cover no-repeat;
+
+    opacity: 0.82;
+    transition: transform 0.6s ease, opacity 0.6s ease;
+}
+
+.mood-romantic:hover::before {
+    transform: scale(1.06);
+    opacity: 1;
+}
+/* MELANCHOLIC MOOD CARD */
+.mood-melancholic {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.mood-melancholic::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background:
+        linear-gradient(
+            rgba(10, 13, 30, 0.30),
+            rgba(10, 13, 30, 0.60)
+        ),
+        url("assets/sad.jfif") center / cover no-repeat;
+
+    opacity: 0.82;
+    transition: transform 0.6s ease, opacity 0.6s ease;
+}
+
+.mood-melancholic:hover::before {
+    transform: scale(1.06);
+    opacity: 1;
+}
+/* ==========================================================
+   HERO SECTION — FUTURISTIC BACKGROUND
+========================================================== */
+
+.hero-visual {
+    position: relative;
+    isolation: isolate;
+}
+
+.hero-visual::before {
+    content: "";
+    position: absolute;
+    inset: -8%;
+    z-index: -1;
+
+    background:
+        linear-gradient(
+            rgba(9, 8, 27, 0.25),
+            rgba(9, 8, 27, 0.40)
+        ),
+        url("assets/futuristic.jfif") center / contain no-repeat;
+
+    opacity: 0.78;
+    pointer-events: none;
+    transition: opacity 0.5s ease;
+}
+
+.hero-visual:hover::before {
+    opacity: 0.95;
+}
+/* ==========================================================
+   PREFERENCES PANEL — COSMIC BACKGROUND
+========================================================== */
+
+.preferences-panel {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.preferences-panel::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background:
+        linear-gradient(
+            rgba(12, 9, 30, 0.35),
+            rgba(12, 9, 30, 0.55)
+        ),
+        url("assets/drip.jfif") center center / cover no-repeat;
+
+    opacity: 0.85;
+    pointer-events: none;
+}
+/* ==========================================================
+   CLOSING SECTION — COSMIC DREAMSCAPE
+========================================================== */
+
+.closing-section {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.closing-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+
+    background:
+        linear-gradient(
+            rgba(12, 8, 30, 0.35),
+            rgba(12, 8, 30, 0.50)
+        ),
+        url("assets/cosmos.jfif") center center / cover no-repeat;
+
+    opacity: 0.85;
+    pointer-events: none;
+}
+
+/* Keep existing content above the image */
+.closing-section > * {
+    position: relative;
+    z-index: 1;
+}
+/* ==========================================================
+   FEATURE CARD 01 — INTELLIGENT DISCOVERY
+========================================================== */
+
+.feature-card:nth-child(1) {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.feature-card:nth-child(1)::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background:
+        linear-gradient(
+            rgba(12, 8, 30, 0.35),
+            rgba(12, 8, 30, 0.65)
+        ),
+        url("assets/brain.jfif") center center / cover no-repeat;
+
+    opacity: 0.85;
+    pointer-events: none;
+    transition: transform 0.6s ease, opacity 0.6s ease;
+}
+
+.feature-card:nth-child(1):hover::before {
+    transform: scale(1.06);
+    opacity: 1;
+}
+/* ==========================================================
+   FEATURE CARD 02 — MOOD MATTERS
+========================================================== */
+
+.feature-card:nth-child(2) {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.feature-card:nth-child(2)::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background:
+        linear-gradient(
+            rgba(12, 8, 30, 0.35),
+            rgba(12, 8, 30, 0.65)
+        ),
+        url("assets/mood.jfif") center center / cover no-repeat;
+
+    opacity: 0.85;
+    pointer-events: none;
+    transition: transform 0.6s ease, opacity 0.6s ease;
+}
+
+.feature-card:nth-child(2):hover::before {
+    transform: scale(1.06);
+    opacity: 1;
+}
+/* ==========================================================
+   FEATURE CARD 03 — LISTEN & EXPLORE
+========================================================== */
+
+.feature-card:nth-child(3) {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.feature-card:nth-child(3)::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background:
+        linear-gradient(
+            rgba(12, 8, 30, 0.35),
+            rgba(12, 8, 30, 0.65)
+        ),
+        url("assets/headphones.jfif") center center / cover no-repeat;
+
+    opacity: 0.85;
+    pointer-events: none;
+    transition: transform 0.6s ease, opacity 0.6s ease;
+}
+
+.feature-card:nth-child(3):hover::before {
+    transform: scale(1.06);
+    opacity: 1;
+}
+/* ==========================================================
+   MUSIC PLAYER — COSMIC SOUND WAVES
+========================================================== */
+
+.player-panel {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.player-panel::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background:
+        linear-gradient(
+            rgba(12, 8, 30, 0.40),
+            rgba(12, 8, 30, 0.60)
+        ),
+        url("assets/waves.jfif") center center / cover no-repeat;
+
+    opacity: 0.85;
+    pointer-events: none;
+}
+
+/* ==========================================================
+   MOODMUSE — PREMIUM COSMIC SONG CARDS
+========================================================== */
+
+.song-card {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    border: 1px solid rgba(190, 157, 235, 0.20);
+    border-radius: 18px;
+    background: linear-gradient(145deg, rgba(48, 35, 71, 0.94), rgba(19, 15, 38, 0.97));
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+    transition: transform 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.song-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(190, 157, 235, 0.65);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3), 0 0 22px rgba(167, 122, 229, 0.22);
+}
+
+.song-card img,
+.song-artwork {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.7s ease, filter 0.7s ease;
+}
+
+.song-card:hover img,
+.song-card:hover .song-artwork {
+    transform: scale(1.055);
+    filter: brightness(1.12);
+}
+
+.song-card-content {
+    position: relative;
+    padding: 20px;
+}
+
+.song-card h3 {
+    color: var(--white);
+    font-family: var(--heading);
+    font-size: 27px;
+    font-weight: 600;
+    line-height: 1.2;
+    transition: color 0.3s ease;
+}
+
+.song-card:hover h3 {
+    color: var(--lavender);
+}
+
+.song-card p {
+    margin-top: 7px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.song-card button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    margin-top: 18px;
+    padding: 11px 19px;
+    border: 1px solid rgba(190, 157, 235, 0.35);
+    border-radius: 9px;
+    color: var(--lavender);
+    background: rgba(167, 122, 229, 0.12);
+    font-family: var(--body);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.35s ease;
+}
+
+.song-card button:hover {
+    color: #20142D;
+    background: var(--lavender);
+    border-color: var(--lavender);
+    box-shadow: 0 0 18px rgba(167, 122, 229, 0.35);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+    .song-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    .song-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .song-card-content {
+        padding: 17px;
+    }
+}
+
+/* ==========================================================
+   MOODMUSE — COSMIC TYPOGRAPHY UPGRADE
+========================================================== */
+
+/* GLOBAL TEXT REFINEMENT */
+
+body {
+    font-family: var(--body);
+    letter-spacing: 0.15px;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* MAIN HEADINGS */
+
+h1, h2, h3,
+.hero-title,
+.section-heading-main,
+.results-heading {
+    font-family: var(--heading);
+    font-weight: 600;
+    letter-spacing: -0.8px;
+}
+
+/* HERO TITLE */
+
+.hero-title {
+    line-height: 1.05;
+    letter-spacing: -1.5px;
+    text-shadow: 0 0 35px rgba(190, 157, 235, 0.13);
+}
+
+.title-italic,
+.heading-italic {
+    color: #C9A9F5;
+    font-style: italic;
+    text-shadow: 0 0 22px rgba(167, 122, 229, 0.25);
+}
+
+/* SECTION HEADINGS */
+
+.section-heading-main,
+.results-heading {
+    color: #F0E7FA;
+    line-height: 1.15;
+    text-shadow: 0 0 25px rgba(190, 157, 235, 0.12);
+}
+
+/* EYEBROWS AND SMALL LABELS */
+
+.eyebrow,
+.hero-eyebrow,
+.ai-indicator,
+.section-index,
+.feature-number {
+    font-family: var(--body);
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+/* NAVIGATION */
+
+.nav-link {
+    letter-spacing: 0.7px;
+    font-weight: 600;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #D6B9FF;
+    text-shadow: 0 0 14px rgba(190, 157, 235, 0.4);
+}
+
+/* MOOD CARD TITLES */
+
+.mood-title {
+    font-family: var(--heading);
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    color: #F5EDFF;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+/* BODY TEXT */
+
+.hero-description,
+.mood-description,
+.song-card p,
+.feature-card p {
+    font-family: var(--body);
+    line-height: 1.8;
+    letter-spacing: 0.2px;
+}
+
+/* SONG TITLES */
+
+.song-card h3 {
+    font-family: var(--heading);
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+
+/* DECORATIVE QUOTES */
+
+.footer-quote,
+.empty-action {
+    font-family: var(--accent);
+    font-style: italic;
+    letter-spacing: 0.5px;
+}
+
+/* BUTTON TYPOGRAPHY */
+
+button,
+.button-primary,
+.button-secondary,
+.nav-cta,
+.discover-button {
+    font-family: var(--body);
+    font-weight: 800;
+    letter-spacing: 0.8px;
+}
+
+/* GOLD ACCENTS */
+
+.results-decoration,
+.empty-star,
+.closing-decoration {
+    color: #D9BD88;
+    text-shadow: 0 0 15px rgba(217, 189, 136, 0.3);
+}
+
+/* SELECTION COLOR */
+
+::selection {
+    color: #FFFFFF;
+    background: rgba(151, 108, 211, 0.65);
+}
+
+/* ==========================================================
+   MOODMUSE — CELESTIAL NAVBAR UPGRADE
+========================================================== */
+
+.navbar {
+    background: rgba(13, 10, 29, 0.78);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+    border-bottom: 1px solid rgba(190, 157, 235, 0.15);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* BRAND */
+
+.brand {
+    transition: transform 0.35s ease;
+}
+
+.brand:hover {
+    transform: translateY(-2px);
+}
+
+.brand-symbol {
+    color: #D6B9FF;
+    filter: drop-shadow(0 0 9px rgba(190, 157, 235, 0.55));
+}
+
+.brand-name {
+    letter-spacing: 1.5px;
+    transition: text-shadow 0.3s ease;
+}
+
+.brand:hover .brand-name {
+    text-shadow: 0 0 18px rgba(190, 157, 235, 0.4);
+}
+
+/* NAVIGATION LINKS */
+
+.nav-link {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -7px;
+    width: 0;
+    height: 1px;
+    background: linear-gradient(90deg, #A77AE5, #E0C6FF);
+    box-shadow: 0 0 9px rgba(190, 157, 235, 0.7);
+    transform: translateX(-50%);
+    transition: width 0.35s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 75%;
+}
+
+/* NAV CTA */
+
+.nav-cta {
+    border: 1px solid rgba(190, 157, 235, 0.4);
+    background: linear-gradient(
+        135deg,
+        rgba(133, 92, 190, 0.35),
+        rgba(167, 122, 229, 0.12)
+    );
+    box-shadow: 0 0 15px rgba(167, 122, 229, 0.08);
+    transition: all 0.35s ease;
+}
+
+.nav-cta:hover {
+    border-color: #D6B9FF;
+    box-shadow: 0 0 22px rgba(167, 122, 229, 0.3);
+    transform: translateY(-2px);
+}
+
+/* ==========================================================
+   MOODMUSE — CINEMATIC HERO UPGRADE
+========================================================== */
+
+/* HERO CONTENT */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-title {
+    color: #F5EDFF;
+    text-shadow:
+        0 2px 20px rgba(190, 157, 235, 0.15),
+        0 0 45px rgba(167, 122, 229, 0.12);
+}
+
+.hero-description {
+    max-width: 560px;
+    color: #C9BEDB;
+    line-height: 1.9;
+}
+
+/* HERO EYEBROW */
+
+.hero-eyebrow {
+    color: #D7B9FF;
+    text-shadow: 0 0 14px rgba(190, 157, 235, 0.35);
+}
+
+/* PRIMARY BUTTON */
+
+.button-primary {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+
+    border: 1px solid rgba(225, 204, 255, 0.5);
+    background: linear-gradient(
+        120deg,
+        #7651AA,
+        #A77AE5,
+        #8060BB
+    );
+
+    color: #FFFFFF;
+
+    box-shadow:
+        0 7px 25px rgba(123, 82, 183, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.button-primary::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background: linear-gradient(
+        110deg,
+        transparent 20%,
+        rgba(255, 255, 255, 0.24) 50%,
+        transparent 80%
+    );
+
+    transform: translateX(-120%);
+    transition: transform 0.65s ease;
+}
+
+.button-primary:hover::before {
+    transform: translateX(120%);
+}
+
+.button-primary:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 12px 32px rgba(123, 82, 183, 0.4),
+        0 0 20px rgba(167, 122, 229, 0.2);
+}
+
+/* SECONDARY BUTTON */
+
+.button-secondary {
+    border: 1px solid rgba(205, 180, 239, 0.35);
+    background: rgba(255, 255, 255, 0.035);
+    color: #E2D5F4;
+
+    backdrop-filter: blur(12px);
+
+    transition: all 0.35s ease;
+}
+
+.button-secondary:hover {
+    border-color: #C9A9F5;
+    background: rgba(167, 122, 229, 0.12);
+    color: #FFFFFF;
+    transform: translateY(-3px);
+}
+
+/* VINYL ATMOSPHERE */
+
+.hero-visual {
+    isolation: isolate;
+}
+
+.visual-center {
+    filter: drop-shadow(0 0 25px rgba(167, 122, 229, 0.2));
+}
+
+.vinyl-label {
+    box-shadow:
+        0 0 18px rgba(167, 122, 229, 0.25),
+        inset 0 0 12px rgba(255, 255, 255, 0.08);
+}
+
+/* FLOATING ELEMENTS */
+
+.floating-element {
+    filter: drop-shadow(0 0 12px rgba(190, 157, 235, 0.35));
+}
+
+.floating-moon,
+.floating-star,
+.floating-note,
+.floating-headphones {
+    transition: filter 0.4s ease;
+}
+
+.hero-visual:hover .floating-element {
+    filter: drop-shadow(0 0 18px rgba(211, 183, 255, 0.55));
+}
+
+/* HERO FOOTNOTE */
+
+.hero-footnote {
+    color: #AFA1C5;
+    letter-spacing: 1px;
+}
+
+/* ==========================================================
+   MOODMUSE — ENCHANTED MOOD CARDS
+========================================================== */
+
+.mood-card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    border: 1px solid rgba(205, 180, 239, 0.22);
+    border-radius: 17px;
+
+    background-color: #17112A;
+
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+
+    transition:
+        transform 0.45s ease,
+        border-color 0.45s ease,
+        box-shadow 0.45s ease;
+}
+
+/* IMAGE OVERLAY */
+
+.mood-card::before {
+    transition:
+        transform 0.8s ease,
+        opacity 0.5s ease,
+        filter 0.5s ease;
+}
+
+.mood-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+
+    background: linear-gradient(
+        180deg,
+        rgba(9, 8, 27, 0.08) 0%,
+        rgba(9, 8, 27, 0.12) 35%,
+        rgba(9, 8, 27, 0.78) 100%
+    );
+
+    opacity: 0.9;
+    transition: opacity 0.45s ease;
+}
+
+/* HOVER EFFECT */
+
+.mood-card:hover {
+    transform: translateY(-8px);
+
+    border-color: rgba(211, 183, 255, 0.7);
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.3),
+        0 0 22px rgba(167, 122, 229, 0.22);
+}
+
+.mood-card:hover::before {
+    transform: scale(1.07);
+    filter: brightness(1.12);
+}
+
+.mood-card:hover::after {
+    opacity: 0.7;
+}
+
+/* CARD CONTENT */
+
+.mood-card > * {
+    position: relative;
+    z-index: 1;
+}
+
+.mood-title {
+    color: #F8F0FF;
+    text-shadow:
+        0 2px 12px rgba(0, 0, 0, 0.65),
+        0 0 15px rgba(190, 157, 235, 0.15);
+}
+
+/* MOOD ICON */
+
+.mood-icon {
+    color: #E2C9FF;
+    filter: drop-shadow(0 0 10px rgba(190, 157, 235, 0.5));
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.mood-card:hover .mood-icon {
+    transform: translateY(-4px) scale(1.08);
+    filter: drop-shadow(0 0 15px rgba(211, 183, 255, 0.75));
+}
+
+/* CARD DESCRIPTION */
+
+.mood-description {
+    color: rgba(245, 235, 255, 0.82);
+    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.6);
+}
+
+/* CARD NUMBER */
+
+.mood-number {
+    color: rgba(225, 205, 255, 0.85);
+    letter-spacing: 2px;
+}
+
+/* CARD ARROW */
+
+.mood-card-arrow {
+    color: #E0C18D;
+    transition: transform 0.4s ease, color 0.4s ease;
+}
+
+.mood-card:hover .mood-card-arrow {
+    color: #F5D9A7;
+    transform: translateX(6px);
+}
+
+/* SELECTED MOOD */
+
+.mood-card.selected {
+    border-color: #D2B2FF;
+
+    box-shadow:
+        0 0 0 1px rgba(210, 178, 255, 0.25),
+        0 0 25px rgba(167, 122, 229, 0.3);
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .mood-card,
+    .mood-card::before,
+    .mood-card::after,
+    .mood-icon,
+    .mood-card-arrow {
+        transition: none;
+    }
+}
+
+/* ==========================================================
+   MOODMUSE — CELESTIAL PREFERENCES PANEL
+========================================================== */
+
+.preferences-panel {
+    position: relative;
+    overflow: hidden;
+
+    border: 1px solid rgba(190, 157, 235, 0.22);
+    border-radius: 20px;
+
+    background:
+        radial-gradient(
+            ellipse at 100% 0%,
+            rgba(167, 122, 229, 0.12),
+            transparent 55%
+        ),
+        linear-gradient(
+            145deg,
+            rgba(35, 25, 56, 0.88),
+            rgba(17, 13, 35, 0.94)
+        );
+
+    backdrop-filter: blur(18px);
+
+    box-shadow:
+        0 12px 35px rgba(0, 0, 0, 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+/* PANEL HEADING */
+
+.preferences-heading {
+    color: #F0E4FF;
+    font-family: var(--heading);
+    font-size: 27px;
+    letter-spacing: 0.3px;
+}
+
+.preferences-heading-icon {
+    color: #D5B5FF;
+    filter: drop-shadow(0 0 9px rgba(190, 157, 235, 0.5));
+}
+
+/* FILTER LABELS */
+
+.filter-group label {
+    color: #D5C5EA;
+    font-family: var(--body);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+/* DROPDOWNS */
+
+.filter-group select,
+#genre,
+#language {
+    width: 100%;
+
+    border: 1px solid rgba(190, 157, 235, 0.25);
+    border-radius: 10px;
+
+    color: #F0E5FF;
+    background-color: rgba(17, 13, 35, 0.92);
+
+    font-family: var(--body);
+    font-size: 13px;
+
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.filter-group select:focus,
+#genre:focus,
+#language:focus {
+    outline: none;
+
+    border-color: #B995EA;
+
+    box-shadow:
+        0 0 0 3px rgba(167, 122, 229, 0.12),
+        0 0 18px rgba(167, 122, 229, 0.12);
+}
+
+.filter-group select option,
+#genre option,
+#language option {
+    color: #F0E5FF;
+    background: #17112A;
+}
+
+/* DISCOVER BUTTON */
+
+.discover-button {
+    border: 1px solid rgba(225, 204, 255, 0.4);
+
+    background: linear-gradient(
+        120deg,
+        #7955AD,
+        #A77AE5,
+        #7655A9
+    );
+
+    color: white;
+
+    box-shadow: 0 5px 20px rgba(123, 82, 183, 0.22);
+
+    transition: all 0.35s ease;
+}
+
+.discover-button:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 28px rgba(123, 82, 183, 0.35),
+        0 0 18px rgba(167, 122, 229, 0.2);
+}
+
+/* PANEL FOOTER */
+
+.preferences-footer {
+    border-top: 1px solid rgba(190, 157, 235, 0.13);
+}
+
+/* ==========================================================
+   MOODMUSE — MIDNIGHT LISTENING CHAMBER
+========================================================== */
+
+/* PLAYER SECTION */
+
+.music-player-section {
+    position: relative;
+    isolation: isolate;
+}
+
+/* PLAYER PANEL */
+
+.player-panel {
+    position: relative;
+    overflow: hidden;
+
+    border: 1px solid rgba(190, 157, 235, 0.24);
+    border-radius: 22px;
+
+    background:
+        radial-gradient(
+            ellipse at 0% 0%,
+            rgba(167, 122, 229, 0.16),
+            transparent 55%
+        ),
+        linear-gradient(
+            145deg,
+            rgba(38, 27, 61, 0.94),
+            rgba(14, 11, 30, 0.97)
+        );
+
+    backdrop-filter: blur(20px);
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* TRACK INFORMATION */
+
+.track-information {
+    gap: 22px;
+}
+
+#track-artwork {
+    border: 1px solid rgba(190, 157, 235, 0.35);
+    border-radius: 15px;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.3),
+        0 0 20px rgba(167, 122, 229, 0.15);
+}
+
+.track-details {
+    color: #F4ECFF;
+}
+
+#current-song {
+    color: #F4ECFF;
+    font-family: var(--heading);
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+
+#current-artist {
+    margin-top: 7px;
+    color: #BDAFD0;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+/* PLAYER STATUS */
+
+.player-status {
+    color: #D2B5FF;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.playing-dot {
+    box-shadow: 0 0 10px rgba(167, 122, 229, 0.8);
+}
+
+/* YOUTUBE PLAYER FRAME */
+
+.youtube-player-wrapper {
+    overflow: hidden;
+
+    border: 1px solid rgba(190, 157, 235, 0.22);
+    border-radius: 16px;
+
+    background: #0C0919;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.25),
+        0 0 20px rgba(167, 122, 229, 0.08);
+}
+
+#youtube-player {
+    border-radius: 16px;
+}
+
+/* PLAYER PLACEHOLDER */
+
+.player-placeholder {
+    color: #C6B5DD;
+    background:
+        radial-gradient(
+            circle at 50% 45%,
+            rgba(167, 122, 229, 0.15),
+            transparent 60%
+        ),
+        #100C20;
+}
+
+.player-placeholder i {
+    color: #D2B5FF;
+    filter: drop-shadow(0 0 14px rgba(190, 157, 235, 0.55));
+}
+
+/* PLAYER HEADING */
+
+.player-heading {
+    color: #F0E5FF;
+    font-family: var(--heading);
+    letter-spacing: 0.3px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .track-information {
+        gap: 14px;
+    }
+
+    #current-song {
+        font-size: 23px;
+    }
+}
+
+/* ==========================================================
+   MOODMUSE — COSMIC ABOUT SECTION
+========================================================== */
+
+.about-section {
+    position: relative;
+    isolation: isolate;
+}
+
+/* ABOUT INTRO */
+
+.about-intro {
+    max-width: 760px;
+    color: #CBBFDB;
+    font-size: 14px;
+    line-height: 2;
+    letter-spacing: 0.25px;
+}
+
+/* FEATURE GRID */
+
+.feature-grid {
+    gap: 22px;
+}
+
+/* FEATURE CARDS */
+
+.feature-card {
+    position: relative;
+    overflow: hidden;
+
+    border: 1px solid rgba(190, 157, 235, 0.2);
+    border-radius: 17px;
+
+    background:
+        radial-gradient(
+            ellipse at 100% 0%,
+            rgba(167, 122, 229, 0.12),
+            transparent 60%
+        ),
+        linear-gradient(
+            145deg,
+            rgba(38, 28, 58, 0.85),
+            rgba(18, 14, 35, 0.95)
+        );
+
+    backdrop-filter: blur(14px);
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+
+    border-color: rgba(205, 174, 255, 0.55);
+
+    box-shadow:
+        0 14px 32px rgba(0, 0, 0, 0.25),
+        0 0 22px rgba(167, 122, 229, 0.15);
+}
+
+/* FEATURE NUMBERS */
+
+.feature-number {
+    color: #C5A4F0;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* FEATURE ICONS */
+
+.feature-icon {
+    color: #D8BBFF;
+
+    filter: drop-shadow(
+        0 0 11px rgba(190, 157, 235, 0.4)
+    );
+
+    transition:
+        transform 0.4s ease,
+        filter 0.4s ease;
+}
+
+.feature-card:hover .feature-icon {
+    transform: translateY(-5px) scale(1.08);
+
+    filter: drop-shadow(
+        0 0 17px rgba(211, 183, 255, 0.7)
+    );
+}
+
+/* FEATURE TITLES */
+
+.feature-card h3 {
+    color: #F1E6FF;
+    font-family: var(--heading);
+    font-size: 25px;
+    font-weight: 600;
+}
+
+/* FEATURE DESCRIPTION */
+
+.feature-card p {
+    color: #BFB1D1;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* FEATURE CARD DECORATION */
+
+.feature-card::after {
+    content: "";
+    position: absolute;
+    right: -35px;
+    bottom: -45px;
+
+    width: 110px;
+    height: 110px;
+
+    border: 1px solid rgba(190, 157, 235, 0.09);
+    border-radius: 50%;
+
+    pointer-events: none;
+
+    transition: transform 0.5s ease;
+}
+
+.feature-card:hover::after {
+    transform: scale(1.4);
+}
+
+/* ==========================================================
+   MOODMUSE — CELESTIAL CLOSING & FOOTER
+========================================================== */
+
+/* CLOSING SECTION */
+
+.closing-section {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 100%,
+            rgba(130, 85, 185, 0.18),
+            transparent 65%
+        );
+}
+
+.closing-decoration {
+    color: #DCC18F;
+    filter: drop-shadow(0 0 12px rgba(220, 193, 143, 0.35));
+}
+
+/* CLOSING BUTTON */
+
+.closing-button {
+    border: 1px solid rgba(215, 190, 250, 0.4);
+
+    background: linear-gradient(
+        120deg,
+        rgba(112, 75, 164, 0.85),
+        rgba(160, 115, 215, 0.85)
+    );
+
+    color: #FFFFFF;
+
+    box-shadow: 0 7px 25px rgba(123, 82, 183, 0.2);
+
+    transition: all 0.35s ease;
+}
+
+.closing-button:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 12px 30px rgba(123, 82, 183, 0.35),
+        0 0 20px rgba(167, 122, 229, 0.2);
+}
+
+/* FOOTER */
+
+.footer {
+    position: relative;
+
+    border-top: 1px solid rgba(190, 157, 235, 0.15);
+
+    background: linear-gradient(
+        180deg,
+        rgba(15, 11, 30, 0.85),
+        rgba(8, 7, 20, 0.98)
+    );
+}
+
+/* FOOTER BRAND */
+
+.footer-brand {
+    color: #F1E6FF;
+    font-family: var(--heading);
+    letter-spacing: 1px;
+}
+
+/* FOOTER LINKS */
+
+.footer-links a {
+    color: #BDB0D0;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #D8BBFF;
+    text-shadow: 0 0 12px rgba(190, 157, 235, 0.35);
+}
+
+/* FOOTER HEADINGS */
+
+.footer-heading {
+    color: #E4D5F5;
+    font-family: var(--body);
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+}
+
+/* FOOTER QUOTE */
+
+.footer-quote {
+    color: #D5C2E9;
+    font-size: 21px;
+    line-height: 1.6;
+}
+
+.footer-quote-symbol {
+    color: #D9BD88;
+    text-shadow: 0 0 12px rgba(217, 189, 136, 0.35);
+}
+
+/* FOOTER BOTTOM */
+
+.footer-bottom {
+    border-top: 1px solid rgba(190, 157, 235, 0.12);
+    color: #91839F;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+/* ==========================================================
+   MOODMUSE — LIVING COSMOS
+   Shooting stars | Floating planets | Cosmic waves
+========================================================== */
+
+/* 1. BACKGROUND ATMOSPHERE */
+
+.ambient-background {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+/* 2. FLOATING PLANET */
+
+.ambient-background::before {
+    content: "";
+    position: absolute;
+
+    width: 155px;
+    height: 155px;
+    top: 17%;
+    right: 8%;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle at 32% 28%,
+            rgba(230, 204, 255, 0.65),
+            rgba(151, 105, 205, 0.35) 25%,
+            rgba(67, 43, 107, 0.65) 65%,
+            rgba(24, 17, 49, 0.2)
+        );
+
+    box-shadow:
+        0 0 35px rgba(167, 122, 229, 0.16),
+        inset -15px -12px 30px rgba(8, 6, 24, 0.45);
+
+    opacity: 0.35;
+
+    animation: planetDrift 18s ease-in-out infinite;
+}
+
+/* PLANET RING */
+
+.background-orbit {
+    transform-origin: center;
+    animation: cosmicOrbit 35s linear infinite;
+}
+
+/* 3. SHOOTING STAR */
+
+.ambient-background::after {
+    content: "";
+    position: absolute;
+
+    top: 18%;
+    left: -15%;
+
+    width: 130px;
+    height: 2px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(213, 185, 255, 0.2),
+        #F1DFFF,
+        transparent
+    );
+
+    box-shadow: 0 0 12px rgba(213, 185, 255, 0.65);
+
+    opacity: 0;
+
+    transform: rotate(-25deg);
+
+    animation: shootingStar 12s linear infinite;
+}
+
+/* 4. TWINKLING STARS */
+
+.star {
+    animation: starTwinkle 4s ease-in-out infinite;
+}
+
+.star-one {
+    animation-delay: 0s;
+}
+
+.star-two {
+    animation-delay: 1.5s;
+}
+
+.star-three {
+    animation-delay: 2.5s;
+}
+
+/* 5. FLOATING NEBULA WAVES */
+
+.ambient-glow {
+    will-change: transform, opacity;
+}
+
+.glow-one {
+    animation: nebulaWaveOne 18s ease-in-out infinite alternate;
+}
+
+.glow-two {
+    animation: nebulaWaveTwo 23s ease-in-out infinite alternate;
+}
+
+.glow-three {
+    animation: nebulaWaveThree 20s ease-in-out infinite alternate;
+}
+
+/* 6. ANIMATION DEFINITIONS */
+
+@keyframes planetDrift {
+    0%, 100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+
+    50% {
+        transform: translate(-18px, 22px) rotate(8deg);
+    }
+}
+
+@keyframes cosmicOrbit {
+    from {
+        rotate: 0deg;
+    }
+
+    to {
+        rotate: 360deg;
+    }
+}
+
+@keyframes shootingStar {
+    0%, 65% {
+        transform: translate(0, 0) rotate(-25deg);
+        opacity: 0;
+    }
+
+    68% {
+        opacity: 0.9;
+    }
+
+    78% {
+        transform: translate(115vw, 65vh) rotate(-25deg);
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+@keyframes starTwinkle {
+    0%, 100% {
+        opacity: 0.3;
+        transform: scale(0.8);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.3);
+    }
+}
+
+@keyframes nebulaWaveOne {
+    from {
+        transform: translate(-12px, 5px) scale(1);
+        opacity: 0.75;
+    }
+
+    to {
+        transform: translate(22px, -18px) scale(1.12);
+        opacity: 1;
+    }
+}
+
+@keyframes nebulaWaveTwo {
+    from {
+        transform: translate(15px, -8px) scale(1.05);
+    }
+
+    to {
+        transform: translate(-25px, 16px) scale(0.95);
+    }
+}
+
+@keyframes nebulaWaveThree {
+    from {
+        transform: translate(-8px, 12px);
+        opacity: 0.6;
+    }
+
+    to {
+        transform: translate(18px, -14px);
+        opacity: 0.95;
+    }
+}
+
+/* 7. ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .ambient-background::before,
+    .ambient-background::after,
+    .ambient-glow,
+    .star,
+    .background-orbit {
+        animation: none !important;
+    }
+}
+/* ==========================================================
+   MOODMUSE — CONSTELLATION MAGIC
+========================================================== */
+
+.ambient-background {
+    --constellation-glow: rgba(204, 177, 255, 0.35);
+}
+
+.ambient-background {
+    background-image:
+        radial-gradient(circle at 12% 24%, rgba(225,205,255,.75) 0 1px, transparent 2px),
+        radial-gradient(circle at 18% 30%, rgba(225,205,255,.55) 0 1px, transparent 2px),
+        radial-gradient(circle at 75% 18%, rgba(225,205,255,.7) 0 1px, transparent 2px),
+        radial-gradient(circle at 82% 25%, rgba(225,205,255,.55) 0 1px, transparent 2px),
+        radial-gradient(circle at 88% 72%, rgba(225,205,255,.65) 0 1px, transparent 2px),
+        radial-gradient(circle at 80% 78%, rgba(225,205,255,.5) 0 1px, transparent 2px);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.ambient-background::before {
+    filter: drop-shadow(0 0 12px var(--constellation-glow));
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ambient-background {
+        background-image: none;
+    }
+}
+/* ==========================================================
+   MOODMUSE — SMOOTH NAVIGATION
+========================================================== */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+section[id] {
+    scroll-margin-top: 100px;
+}
+
+.nav-link {
+    position: relative;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -7px;
+    width: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #D6B9FF, transparent);
+    transform: translateX(-50%);
+    transition: width 0.35s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+/* ==========================================================
+   MOODMUSE — FINAL POLISH
+   Glass details | Focus states | Scrollbar | Refinement
+========================================================== */
+
+/* Elegant scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0B091B;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #A77AE5, #574078);
+    border-radius: 20px;
+    border: 2px solid #0B091B;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #D6B9FF;
+}
+
+/* Consistent focus accessibility */
+button:focus-visible,
+a:focus-visible,
+select:focus-visible,
+input:focus-visible {
+    outline: 2px solid #D6B9FF;
+    outline-offset: 4px;
+}
+
+/* Refined selection and image rendering */
+img {
+    image-rendering: auto;
+}
+
+/* Subtle glass detail on interactive panels */
+.preferences-panel,
+.player-panel,
+.feature-card {
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+/* Gentle interaction feedback */
+button,
+a,
+.mood-card,
+.song-card,
+.feature-card {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Avoid accidental horizontal overflow */
+body {
+    overflow-x: clip;
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
