@@ -33,11 +33,10 @@ def get_moods():
         "moods": moods
     })
 
-
 # Get song recommendations
 @app.route("/api/recommend", methods=["POST"])
 def recommend_songs():
-
+    
     try:
 
         data = request.get_json(silent=True) or {}
