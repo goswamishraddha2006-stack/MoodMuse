@@ -209,23 +209,60 @@ function normalizeText(value) {
    Allows users to select multiple moods.
 ============================================================ */
 
+
+
 function initializeMoodSelection() {
 
     DOM.moodCards.forEach(card => {
 
-        card.addEventListener("click", () => {
+        card.style.cursor = "pointer";
+        card.setAttribute("role", "button");
+        card.setAttribute("aria-pressed", "false");
 
-            const mood = card.dataset.mood;
+        card.addEventListener("click", function () {
+
+            const mood = this.dataset.mood;
 
             if (!mood) return;
 
-            toggleMood(mood, card);
+            const isSelected = state.selectedMoods.includes(mood);
+
+            if (isSelected) {
+
+                state.selectedMoods =
+                    state.selectedMoods.filter(item => item !== mood);
+
+                this.classList.remove("active");
+                this.setAttribute("aria-pressed", "false");
+
+                // Remove selected appearance.
+                this.style.outline = "none";
+                this.style.borderColor = "";
+                this.style.backgroundColor = "";
+
+            } else {
+
+                state.selectedMoods.push(mood);
+
+                this.classList.add("active");
+                this.setAttribute("aria-pressed", "true");
+
+                // Visible selected appearance.
+                this.style.outline = "2px solid #c4a5ff";
+                this.style.outlineOffset = "3px";
+                this.style.borderColor = "#c4a5ff";
+                this.style.backgroundColor = "rgba(145, 100, 210, 0.18)";
+
+            }
+
+            updateSelectedMoods();
 
         });
 
     });
 
 }
+
 
 
 // Add or remove a selected mood.
