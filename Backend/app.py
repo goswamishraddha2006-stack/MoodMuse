@@ -1,4 +1,3 @@
-
 from flask import Flask, request, jsonify
 from flask_cors import CORS
 
@@ -13,11 +12,11 @@ CORS(app)
 @app.route("/", methods=["GET"])
 def home():
 
+
     return jsonify({
         "message": "Welcome to MoodMuse API!",
         "status": "Backend is running"
     })
-
 
 # Get available moods
 @app.route("/api/moods", methods=["GET"])
