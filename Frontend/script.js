@@ -18,7 +18,7 @@
 const CONFIG = {
 
     // Flask API endpoint.
-    API_URL: "/recommend",
+    API_URL: "http://127.0.0.1:5000/recommend",
 
     // Number of recommendations to display.
     MAX_RESULTS: 30,

@@ -25,7 +25,7 @@ def get_moods():
     moods = sorted({
         mood
         for song in music_recommender.songs
-        for mood in song["mood"]
+        for mood in song["moods"]
     })
 
     return jsonify({
@@ -35,6 +35,7 @@ def get_moods():
 
 # Get song recommendations
 @app.route("/api/recommend", methods=["POST"])
+@app.route("/recommend", methods=["POST"])
 def recommend_songs():
     
     try:
